@@ -9,6 +9,7 @@ apt upgrade
 base sixty four decode: base64 -d
 base sixty four: base64
 concat: cat
+copilot
 cat
 changed directory: cd
 change directory: cd
@@ -19,7 +20,7 @@ change mode make executable: chmod -x
 change owner recurse: chown -R
 change owner: chown
 copy: cp
-code
+code: beans-code.cmd
 codium
 curl
 cut
